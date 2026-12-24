@@ -1,31 +1,31 @@
-# 日本株 市場の温度計と注目テーマ（2026年12月23日）
+# 日本株 市場の温度計と注目テーマ（2026年12月24日）
 
-2026/12/22 終値ベース。
+2026/12/23 終値ベース。
 
 ## 市場の温度計
-総合は **53（中立）**。0＝極度の悲観〜100＝極度の楽観。
+総合は **64（楽観）**。0＝極度の悲観〜100＝極度の楽観。
 
-- VIX（米国の恐怖指数）：17.35（平穏）
-- 騰落レシオ（25日）：101.9（中立）
-- ニュースの不安度：1.7倍（増加）
+- VIX（米国の恐怖指数）：15.68（平穏）
+- 騰落レシオ（25日）：107.4（中立）
+- ニュースの不安度：1.0倍（やや増加）
 
 ## 注目度ランキング（上位5テーマ）
 50が平常、70を超えると注目。
 
-1. [半導体製造装置関連株](https://kabu.hyakuretsu.com/theme/%E5%8D%8A%E5%B0%8E%E4%BD%93%E8%A3%BD%E9%80%A0%E8%A3%85%E7%BD%AE.html)：nan点（前日比 +nan）　牽引：平田機工 -1.6% / レーザーテック -2.6%
-2. [AI・データセンター関連株](https://kabu.hyakuretsu.com/theme/AI%E3%83%BB%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC.html)：nan点（前日比 +nan）　牽引：日立 -0.1% / 富士通 -0.5%
-3. [サイバーセキュリティ関連株](https://kabu.hyakuretsu.com/theme/%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3.html)：nan点（前日比 +nan）　牽引：FFRI +4.6% / HENNGE +1.9%
-4. [ロボット・フィジカルAI関連株](https://kabu.hyakuretsu.com/theme/%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%ABAI%E3%83%BB%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88.html)：nan点（前日比 +nan）　牽引：ファナック +0.0% / キーエンス -0.0%
-5. [量子コンピューター関連株](https://kabu.hyakuretsu.com/theme/%E9%87%8F%E5%AD%90%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%BC.html)：nan点（前日比 +nan）　牽引：NEC +0.5% / フィックスターズ -0.4%
+1. [海運株](https://kabu.hyakuretsu.com/theme/%E6%B5%B7%E9%81%8B.html)：67点（前日比 +nan）　牽引：共栄タンカー +4.6% / 川崎汽船 +1.8%
+2. [宇宙関連株](https://kabu.hyakuretsu.com/theme/%E5%AE%87%E5%AE%99.html)：62点（前日比 +nan）　牽引：三菱重工 +0.8% / アストロスケール +0.8%
+3. [レアアース関連株](https://kabu.hyakuretsu.com/theme/%E3%83%AC%E3%82%A2%E3%82%A2%E3%83%BC%E3%82%B9.html)：61点（前日比 +nan）　牽引：第一稀元素化学 +2.8% / 東洋エンジニアリング +2.2%
+4. [原発関連株・電力株](https://kabu.hyakuretsu.com/theme/%E9%9B%BB%E5%8A%9B%E3%83%BB%E5%8E%9F%E7%99%BA.html)：59点（前日比 +nan）　牽引：日揮HD +2.6% / 東京電力HD +0.1%
+5. [ロボット・フィジカルAI関連株](https://kabu.hyakuretsu.com/theme/%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%ABAI%E3%83%BB%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88.html)：55点（前日比 +nan）　牽引：ナブテスコ +3.2% / THK +2.6%
 
 ## これから動きそうなテーマ（先回りスコア上位）
 
-- [半導体製造装置関連株](https://kabu.hyakuretsu.com/theme/%E5%8D%8A%E5%B0%8E%E4%BD%93%E8%A3%BD%E9%80%A0%E8%A3%85%E7%BD%AE.html)：nan点　米国安 SMH -0.7% ／ ニュース急増 5.2倍
-- [AI・データセンター関連株](https://kabu.hyakuretsu.com/theme/AI%E3%83%BB%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC.html)：nan点　ニュース急増 1.6倍
-- [サイバーセキュリティ関連株](https://kabu.hyakuretsu.com/theme/%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3.html)：nan点
+- [インバウンド関連株](https://kabu.hyakuretsu.com/theme/%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89.html)：61点　決算 1日後: 高島屋 ／ 株価はまだ平常
+- [レアアース関連株](https://kabu.hyakuretsu.com/theme/%E3%83%AC%E3%82%A2%E3%82%A2%E3%83%BC%E3%82%B9.html)：60点　米国高 REMX +1.4% ／ ニュース急増 7.5倍 ／ 株価はまだ平常
+- [原発関連株・電力株](https://kabu.hyakuretsu.com/theme/%E9%9B%BB%E5%8A%9B%E3%83%BB%E5%8E%9F%E7%99%BA.html)：56点　ニュース急増 26.5倍 ／ 株価はまだ平常
 
 ## 決算サプライズ
-直近3営業日の開示で、上方修正・増配・大幅増益の銘柄は12銘柄。
+直近3営業日の開示で、上方修正・増配・大幅増益の銘柄は10銘柄。
 
 ---
 毎営業日の更新はこちら：https://kabu.hyakuretsu.com/
